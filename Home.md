@@ -32,5 +32,5 @@ Fine-tune the HD-CNN. At the end of fine-tuning, the single view testing accurac
 Set variable '_caffe_root_' based on your environment and get the multiview testing accuracy in the last cell which should be around 58.7%.
 
 
-* References
+# References
 [1] HD-CNN: Hierarchical Deep Convolutional Neural Network for Image Classification. 
