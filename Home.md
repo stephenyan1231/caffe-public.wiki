@@ -1,5 +1,5 @@
 # Introduction
-This is my private forked Caffe, originally from Berkeley Vision and Learning Center.
+This is a private forked Caffe, originally from Berkeley Vision and Learning Center.
 It implements Hierarchical Deep Convolutional Neural Network (HD-CNN) [1] in feature Branch _decision-cnn_.
 
 # Citing HD-CNN
@@ -41,3 +41,6 @@ Set variable '_caffe_root_' based on your environment and get the multiview test
 
 # References
 [1] HD-CNN: Hierarchical Deep Convolutional Neural Network for Image Classification. 
+
+# Contributors
+[Zhicheng Yan](https://sites.google.com/site/homepagezhichengyan/), Vignesh Jagadeesh, Robinson Piramuthu, Wei Di, Dennis Decoste
