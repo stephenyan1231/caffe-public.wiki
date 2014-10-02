@@ -31,4 +31,6 @@ Fine-tune the HD-CNN. At the end of fine-tuning, the single view testing accurac
 * Run ${CAFFE_ROOT}/examples/cifar100/cifar100_classification.ipynb in IPython notebook.
 Set variable '_caffe_root_' based on your environment and get the multiview testing accuracy in the last cell which should be around 58.7%.
 
+
+* References
 [1] HD-CNN: Hierarchical Deep Convolutional Neural Network for Image Classification. 
