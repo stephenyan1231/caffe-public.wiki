@@ -14,6 +14,21 @@ Please refer to the original installation instructions of Caffe to build up the 
 # Usage
 Here we prepare a set of scripts to reproduce the experiment **HD-CNN + CIFAR100-CNN** in Table 4 of paper [1]
 
-
+* ${CAFFE_ROOT}/data/cifar100/get_cifar100_float.sh.  
+Get pre-processed CIFAR100 dataset in float data type.
+* ${CAFFE_ROOT}/examples/cifar100/create_cifar100_float.sh. 
+Create a level-db database for CIFAR100 dataset
+* ${CAFFE_ROOT}/examples/cifar100/create_cifar100_float_clusterid_5clusters_CNN.sh. 
+Create a level-db database for pre-training the coarse category component of HD-CNN
+* ${CAFFE_ROOT}/examples/cifar100/train_CNN_float_crop_full8_clusterid_5clusters.sh. 
+Pre-train the coarse category component of HD-CNN
+* ${CAFFE_ROOT}/examples/cifar100/create_cifar100_float_cluster_confusion_mat_5clusters_CNN.sh
+Create level-db databases for pre-training branching fine category components of HD-CNN
+* ${CAFFE_ROOT}/examples/cifar100/finetune_CNN_float_crop_full8_5clusters_cluster_confusion_mat_v2.sh
+Pre-train branching fine category components of HD-CNN
+* ${CAFFE_ROOT}/examples/cifar100/finetune_from_CNN_float_crop_full8_5clusters_v2.sh
+Fine-tune the HD-CNN. At the end of fine-tuning, the single view testing accuracy should be around 55%
+* Run ${CAFFE_ROOT}/examples/cifar100/cifar100_classification.ipynb in IPython notebook.
+Set variable '_caffe_root_' based on your environment and get the multiview testing accuracy in the last cell which should be around 58.7%.
 
 [1] HD-CNN: Hierarchical Deep Convolutional Neural Network for Image Classification. 
