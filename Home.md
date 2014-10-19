@@ -23,6 +23,9 @@ Create a level-db database for CIFAR100 dataset
 * ${CAFFE_ROOT}/examples/cifar100/**create_cifar100_float_train_train_val**.sh.  
 Randomly split the training set into train_train set(40K images) and train_val set (10K images). Create level-db databases for them.
 
+* ${CAFFE_ROOT}/examples/cifar100/**train_CNN_float_crop_full8_train_train_val**.sh.  
+Train a CNN network using train_train as training set and train_val as testing set.
+
 * ${CAFFE_ROOT}/examples/cifar100/**create_cifar100_float_clusterid_5clusters_CNN**.sh.   
 Create a level-db database for pre-training the coarse category component of HD-CNN
 
