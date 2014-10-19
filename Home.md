@@ -20,6 +20,9 @@ Get pre-processed CIFAR100 dataset in float data type.
 * ${CAFFE_ROOT}/examples/cifar100/**create_cifar100_float**.sh.  
 Create a level-db database for CIFAR100 dataset
 
+* ${CAFFE_ROOT}/examples/cifar100/**create_cifar100_float_train_train_val**.sh.  
+Randomly split the training set into train_train set(40K images) and train_val set (10K images). Create level-db databases for them.
+
 * ${CAFFE_ROOT}/examples/cifar100/**create_cifar100_float_clusterid_5clusters_CNN**.sh.   
 Create a level-db database for pre-training the coarse category component of HD-CNN
 
