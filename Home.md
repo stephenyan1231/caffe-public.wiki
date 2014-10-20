@@ -44,7 +44,7 @@ Pre-train branching fine category components of HD-CNN
 * ${CAFFE_ROOT}/examples/cifar100/**finetune_from_CNN_float_crop_full8_5clusters_v2**.sh.   
 Fine-tune the HD-CNN. At the end of fine-tuning, the single view testing accuracy should be around 55%
 
-* Run ${CAFFE_ROOT}/examples/cifar100/**cifar100_classification**.ipynb in IPython notebook.
+* Run ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_classification**.ipynb in IPython notebook.
 Set variable '_caffe_root_' based on your environment and get the multiview testing accuracy in the last cell which should be around 58.7%.
 
 
