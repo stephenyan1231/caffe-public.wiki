@@ -26,7 +26,7 @@ Randomly split the training set into train_train set(40K images) and train_val s
 * ${CAFFE_ROOT}/examples/cifar100/**train_CNN_float_crop_full8_train_train_val**.sh.  
 Train a CNN network using train_train as training set and train_val as testing set.
 
-*${CAFFE_ROOT}/examples/cifar100/**extract_features_multilayer_CNN_float_crop_full8_train_train_val**.sh.
+* ${CAFFE_ROOT}/examples/cifar100/**extract_features_multilayer_CNN_float_crop_full8_train_train_val**.sh.
 Extract class probability of train_val set using the trained CNN in the last step.
 
 * ${CAFFE_ROOT}/examples/cifar100/**create_cifar100_float_clusterid_5clusters_CNN**.sh.   
