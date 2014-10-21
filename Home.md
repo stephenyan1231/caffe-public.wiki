@@ -32,7 +32,7 @@ Train a CNN network using train_train as training set and train_val as testing s
 * ${CAFFE_ROOT}/examples/cifar100/**extract_features_multilayer_CNN_float_crop_full8_train_train_val**.sh.
 Extract class probability of train_val set using the trained CNN in the last step.
 
-* Open ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_CNN**.ipynb in ipython notebook.
+* Open ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_CNN**.ipynb in ipython notebook and sequentially execute all cells.
 Get class confusion matrix and cluster 100 classes into 5 clusters.
 
 * ${CAFFE_ROOT}/examples/cifar100/**create_cifar100_float_clusterid_5clusters_CNN**.sh.   
