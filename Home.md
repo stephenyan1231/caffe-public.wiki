@@ -11,6 +11,9 @@ TO BE FILLED
 # Installation
 Please refer to the original installation instructions of Caffe to build up the app.
 
+# Configuration
+1. adapt script **setup.sh** and run it 
+
 # Usage
 Here we prepare a set of scripts to reproduce the experiment **HD-CNN + CIFAR100-CNN** in Table 4 of paper [1]
 
