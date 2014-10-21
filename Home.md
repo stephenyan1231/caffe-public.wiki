@@ -15,7 +15,9 @@ Please refer to the original installation instructions of Caffe to build up the 
 1. adapt script **setup.sh** and run it by doing '**. setup.sh**'
 
 # Usage
-Here we prepare a set of scripts to reproduce the experiment **HD-CNN + CIFAR100-CNN** in Table 4 of paper [1]
+
+
+Follow the steps below to reproduce the experiment **HD-CNN + CIFAR100-CNN** in Table 4 of paper [1]
 
 * ${CAFFE_ROOT}/data/cifar100/**get_cifar100_float**.sh.   
 Get pre-processed CIFAR100 dataset in float data type.
@@ -52,6 +54,16 @@ Fine-tune the HD-CNN. At the end of fine-tuning, the single view testing accurac
 
 * Open ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_classification**.ipynb in IPython notebook. Execute all the cells sequentially.
 Set variable '_caffe_root_' based on your environment and get the multiview testing accuracy in the last cell which should be around 58.7%.
+
+
+
+Follow the steps below to reproduce the experiment **HD-CNN + CIFAR100-NIN** in Table 4 of paper [1]
+
+* ${CAFFE_ROOT}/examples/cifar100/**train_NIN_float_crop_train_train_val**.sh.  
+Train a NIN network using train_train as training set and train_val as testing set.
+
+* ${CAFFE_ROOT}/examples/cifar100/**extract_features_multilayer_NIN_float_crop_train_train_val**.sh.
+Extract class probability of train_val set using the trained CNN in the last step.
 
 
 # References
