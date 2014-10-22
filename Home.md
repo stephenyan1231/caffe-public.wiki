@@ -66,6 +66,9 @@ Train a NIN network using train_train as training set and train_val as testing s
 Extract class probability of train_val set using the trained CNN in the last step.
 
 
+* ${CAFFE_ROOT}/examples/cifar100/**finetune_from_NIN_float_crop_fulllabel_5clusters_complete_v3.5**.sh.
+Fine-tune the HD-CNN. At the end of fine-tuning, the single view testing accuracy should be around **63.9%**
+
 # References
 [1] HD-CNN: Hierarchical Deep Convolutional Neural Network for Image Classification. 
 
