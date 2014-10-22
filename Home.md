@@ -53,8 +53,9 @@ Pre-train branching fine category components of HD-CNN
 Fine-tune the HD-CNN. At the end of fine-tuning, the single view testing accuracy should be around **55%**
 
 * Open ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_classification**.ipynb in IPython notebook. 
-Set **model_type** to **HDCNN_CNN** and execute all the cells sequentially.
-Set variable '_caffe_root_' based on your environment and get the multiview testing accuracy in the last cell which should be around **58.7%** .
+
+Set _caffe_root_ based on your environment and set _model_type_ to **HDCNN_CNN** and execute all the cells sequentially.
+The multiview testing accuracy in the last cell which should be around **58.7%** .
 
 
 
@@ -71,8 +72,8 @@ Extract class probability of train_val set using the trained CNN in the last ste
 Fine-tune the HD-CNN. At the end of fine-tuning, the single view testing accuracy should be around **63.9%**
 
 * Open ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_classification**.ipynb in IPython notebook. 
-Set **model_type** to **HDCNN_NIN** and execute all the cells sequentially.
-Set variable '_caffe_root_' based on your environment and get the multiview testing accuracy in the last cell which should be around **65.3%** .
+Set _caffe_root_ based on your environment and set _model_type_ to **HDCNN_NIN** and execute all the cells sequentially.
+The multiview testing accuracy in the last cell which should be around **65.3%** .
 
 # References
 [1] HD-CNN: Hierarchical Deep Convolutional Neural Network for Image Classification. 
