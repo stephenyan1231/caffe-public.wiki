@@ -52,10 +52,7 @@ Pre-train branching fine category components of HD-CNN
 * ${CAFFE_ROOT}/examples/cifar100/**finetune_from_CNN_float_crop_full8_5clusters_v2**.sh.   
 Fine-tune the HD-CNN. At the end of fine-tuning, the single view testing accuracy should be around **55%**
 
-* Open ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_classification**.ipynb in IPython notebook. 
-
-Set _caffe_root_ based on your environment and set _model_type_ to **HDCNN_CNN** and execute all the cells sequentially.
-The multiview testing accuracy in the last cell which should be around **58.7%** .
+* Open ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_classification**.ipynb in IPython notebook. Set _caffe_root_ based on your environment and set _model_type_ to **HDCNN_CNN** and execute all the cells sequentially. The multiview testing accuracy in the last cell which should be around **58.7%** .
 
 
 
@@ -71,9 +68,7 @@ Extract class probability of train_val set using the trained CNN in the last ste
 * ${CAFFE_ROOT}/examples/cifar100/**finetune_from_NIN_float_crop_fulllabel_5clusters_complete_v3.5**.sh.
 Fine-tune the HD-CNN. At the end of fine-tuning, the single view testing accuracy should be around **63.9%**
 
-* Open ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_classification**.ipynb in IPython notebook. 
-Set _caffe_root_ based on your environment and set _model_type_ to **HDCNN_NIN** and execute all the cells sequentially.
-The multiview testing accuracy in the last cell which should be around **65.3%** .
+* Open ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_classification**.ipynb in IPython notebook. Set _caffe_root_ based on your environment and set _model_type_ to **HDCNN_NIN** and execute all the cells sequentially. The multiview testing accuracy in the last cell which should be around **65.3%** .
 
 # References
 [1] HD-CNN: Hierarchical Deep Convolutional Neural Network for Image Classification. 
