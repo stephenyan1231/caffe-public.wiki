@@ -64,13 +64,14 @@ Train a NIN network using train_train as training set and train_val as testing s
 * ${CAFFE_ROOT}/examples/cifar100/**extract_features_multilayer_NIN_float_crop_train_train_val**.sh.
 Extract class probability of train_val set using the trained CNN in the last step.
 
-
 * Open ${CAFFE_ROOT}/examples/cifar100/decision_CNN/python/**cifar100_NIN**.ipynb in ipython notebook and sequentially execute all cells.
 Get class confusion matrix and cluster 100 classes into 5 clusters.
 
 * ${CAFFE_ROOT}/examples/cifar100/**create_cifar100_float_clusterid_5clusters_NIN**.sh.   
 Create a level-db database for pre-training the coarse category component of HD-CNN
 
+* ${CAFFE_ROOT}/examples/cifar100/**train_NIN_float_crop_clusterid_5clusters**.sh.   
+Pre-train the coarse category component of HD-CNN
 
 
 * ${CAFFE_ROOT}/examples/cifar100/**finetune_from_NIN_float_crop_fulllabel_5clusters_complete_v3.5**.sh.
