@@ -1,6 +1,6 @@
 # Introduction
 This is a private forked Caffe, originally from Berkeley Vision and Learning Center.
-It implements Hierarchical Deep Convolutional Neural Network (HD-CNN) [1] in feature Branch _decision-cnn_.
+It implements Hierarchical Deep Convolutional Neural Network (HD-CNN) [1] in feature Branch **decision-cnn.**
 
 # Citing HD-CNN
 
