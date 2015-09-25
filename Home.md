@@ -6,7 +6,7 @@ It implements Hierarchical Deep Convolutional Neural Network (HD-CNN) [1] in fea
 
 Please cite the following paper if you find HD-CNN is helpful to your work
 
-Zhicheng Yan, Hao Zhang, Robinson Piramuthu, Vignesh Jagadeesh, Dennis DeCoste, Wei Di, Yizhou Yu. HD-CNN: Hierarchical Deep Convolutional Neural Network for Large Scale Visual Recognition. arXiv: preprint arXiv:1410.0736, 2014.
+Zhicheng Yan, Hao Zhang, Robinson Piramuthu, Vignesh Jagadeesh, Dennis DeCoste, Wei Di, Yizhou Yu. HD-CNN: Hierarchical Deep Convolutional Neural Networks for Large Scale Visual Recognition. ICCV. 2015
 
 # Code Usage
 For code usage, please refer to this [page](https://sites.google.com/site/homepagezhichengyan/home/hdcnn).
