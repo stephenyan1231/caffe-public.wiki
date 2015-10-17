@@ -1,5 +1,5 @@
 # Introduction
-This is a private forked Caffe, originally from Berkeley Vision and Learning Center.
+This is a public forked Caffe, originally from Berkeley Vision and Learning Center.
 It implements Hierarchical Deep Convolutional Neural Networks (HD-CNN) in feature branch '**hdcnn**'.
 
 # Citing HD-CNN
