@@ -1,8 +1,8 @@
 # Introduction
 This is a public forked Caffe, originally from Berkeley Vision and Learning Center.
-It implements Hierarchical Deep Convolutional Neural Networks (HD-CNN) in feature branch '**hdcnn**'.
 
-Project page: [HD-CNN](https://sites.google.com/site/homepagezhichengyan/home/hdcnn)
+It implements Hierarchical Deep Convolutional Neural Networks ([HD-CNN](https://sites.google.com/site/homepagezhichengyan/home/hdcnn)) in feature branch '**hdcnn**'.
+
 # Citing HD-CNN
 
 Please cite the following paper if you find HD-CNN is helpful to your work
