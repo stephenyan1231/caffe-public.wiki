@@ -9,4 +9,9 @@ For code usage, please refer to this [page](https://sites.google.com/site/homepa
 
 Please cite the following paper if you find HD-CNN is helpful to your work
 
-Zhicheng Yan, Hao Zhang, Robinson Piramuthu, Vignesh Jagadeesh, Dennis DeCoste, Wei Di, Yizhou Yu. HD-CNN: Hierarchical Deep Convolutional Neural Networks for Large Scale Visual Recognition. ICCV. 2015
+@inproceedings{yanhd,
+  title={HD-CNN: Hierarchical Deep Convolutional Neural Network for Large Scale Visual Recognition},
+  author={Yan, Zhicheng and Zhang, Hao and Piramuthu, Robinson and Jagadeesh, Vignesh and DeCoste, Dennis and Di, Wei and Yu, Yizhou},
+  booktitle = {ICCV'15: Proc. IEEE 15th International Conf. on Computer Vision},
+  year = {2015} 
+}
